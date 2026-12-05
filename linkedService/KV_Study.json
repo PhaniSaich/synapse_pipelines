@@ -1,0 +1,10 @@
+{
+	"name": "KV_Study",
+	"properties": {
+		"annotations": [],
+		"type": "AzureKeyVault",
+		"typeProperties": {
+			"baseUrl": "https://kv-study.vault.azure.net/"
+		}
+	}
+}
