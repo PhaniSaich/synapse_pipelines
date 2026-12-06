@@ -2,16 +2,30 @@
 	"name": "VM_SQLServer",
 	"type": "Microsoft.Synapse/workspaces/linkedservices",
 	"properties": {
+		"parameters": {
+			"Par_Ls_Server": {
+				"type": "string",
+				"defaultValue": "172.16.0.4"
+			},
+			"Par_Ls_Username": {
+				"type": "string",
+				"defaultValue": "sqladmin"
+			},
+			"Par_Ls_DbName": {
+				"type": "string",
+				"defaultValue": "initial_study"
+			}
+		},
 		"annotations": [],
 		"type": "SqlServer",
 		"typeProperties": {
-			"server": "172.16.0.4",
-			"database": "initial_study",
+			"server": "@{linkedService().Par_Ls_Server}",
+			"database": "@{linkedService().Par_Ls_DbName}",
 			"encrypt": "optional",
 			"trustServerCertificate": true,
 			"authenticationType": "SQL",
-			"userName": "sqladmin",
-			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiJmYTk3NDNiZi1hOTMzLTRhZDMtODgwZi02ZDIyYTM5YTE2OGIiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+			"userName": "@{linkedService().Par_Ls_Username}",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiI4NTI2MzEwZi1jZTNiLTRhZjItYmIzNS03NDI5ZTY4ZDM4OTYiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
 		},
 		"connectVia": {
 			"referenceName": "SHIR-Study001",
