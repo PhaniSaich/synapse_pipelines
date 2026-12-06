@@ -47,7 +47,7 @@
 						"referenceName": "VM_SqlServer_DS",
 						"type": "DatasetReference",
 						"parameters": {
-							"Par_Ds_DbName": "test"
+							"Par_Ds_DbName": "initial_study"
 						}
 					}
 				],
