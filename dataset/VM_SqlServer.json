@@ -3,7 +3,26 @@
 	"properties": {
 		"linkedServiceName": {
 			"referenceName": "VM_SQLServer",
-			"type": "LinkedServiceReference"
+			"type": "LinkedServiceReference",
+			"parameters": {
+				"Par_Ls_Server": "172.16.0.4",
+				"Par_Ls_Username": "sqladmin",
+				"Par_Ls_DbName": "initial_study"
+			}
+		},
+		"parameters": {
+			"Par_Ds_Server": {
+				"type": "string",
+				"defaultValue": "172.16.0.4"
+			},
+			"Par_Ds_UserName": {
+				"type": "string",
+				"defaultValue": "sqladmin"
+			},
+			"Par_Ds_DbName": {
+				"type": "string",
+				"defaultValue": "initial_study"
+			}
 		},
 		"annotations": [],
 		"type": "SqlServerTable",
