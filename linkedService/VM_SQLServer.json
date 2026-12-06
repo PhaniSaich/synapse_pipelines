@@ -4,16 +4,13 @@
 	"properties": {
 		"parameters": {
 			"Par_Ls_Server": {
-				"type": "string",
-				"defaultValue": "172.16.0.4"
+				"type": "string"
 			},
 			"Par_Ls_Username": {
-				"type": "string",
-				"defaultValue": "sqladmin"
+				"type": "string"
 			},
 			"Par_Ls_DbName": {
-				"type": "string",
-				"defaultValue": "initial_study"
+				"type": "string"
 			}
 		},
 		"annotations": [],
@@ -25,7 +22,7 @@
 			"trustServerCertificate": true,
 			"authenticationType": "SQL",
 			"userName": "@{linkedService().Par_Ls_Username}",
-			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiI4NTI2MzEwZi1jZTNiLTRhZjItYmIzNS03NDI5ZTY4ZDM4OTYiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiJhMGIyMTg3YS05YTkxLTRjZWItYjhlNy1kMzlkMjkyYWQzNGQiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
 		},
 		"connectVia": {
 			"referenceName": "SHIR-Study001",
