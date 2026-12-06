@@ -17,12 +17,12 @@
 		"type": "SqlServer",
 		"typeProperties": {
 			"server": "@{linkedService().Par_Ls_Server}",
-			"database": "@{linkedService().Par_Ls_DbName}",
+			"database": "initial_study",
 			"encrypt": "optional",
 			"trustServerCertificate": true,
 			"authenticationType": "SQL",
-			"userName": "@{linkedService().Par_Ls_Username}",
-			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiJhMGIyMTg3YS05YTkxLTRjZWItYjhlNy1kMzlkMjkyYWQzNGQiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+			"userName": "sqladmin",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiI1ZGM2YjQyMC02NDcxLTQ3MWEtYjU1Ni0xZTM0NTc5MTEyZjQiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
 		},
 		"connectVia": {
 			"referenceName": "SHIR-Study001",
