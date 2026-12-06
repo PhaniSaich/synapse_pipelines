@@ -1,5 +1,5 @@
 {
-	"name": "VM_SqlServer",
+	"name": "VM_SqlServer_DS",
 	"properties": {
 		"linkedServiceName": {
 			"referenceName": "VM_SQLServer",
