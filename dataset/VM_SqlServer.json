@@ -1,0 +1,12 @@
+{
+	"name": "VM_SqlServer",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "VM_SQLServer",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "SqlServerTable",
+		"schema": []
+	}
+}
