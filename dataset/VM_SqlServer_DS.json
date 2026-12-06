@@ -3,7 +3,18 @@
 	"properties": {
 		"linkedServiceName": {
 			"referenceName": "VM_SQLServer",
-			"type": "LinkedServiceReference"
+			"type": "LinkedServiceReference",
+			"parameters": {
+				"Par_Ls_Db": {
+					"value": "@dataset().Par_Ds_DbName",
+					"type": "Expression"
+				}
+			}
+		},
+		"parameters": {
+			"Par_Ds_DbName": {
+				"type": "string"
+			}
 		},
 		"annotations": [],
 		"type": "SqlServerTable",
